@@ -1,0 +1,6 @@
+{
+  "name": "Mis Gastos Ultimate",
+  "description": "Administra tus ingresos, gastos, ahorros y presupuestos con sincronización en la nube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
